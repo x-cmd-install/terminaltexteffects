@@ -37,7 +37,7 @@ Total: **78,594** lines of code across **309** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 4,324 · **Forks**: 97 · **Open issues**: 176 · **Contributors**: 10
+- **Stars**: 4,327 · **Forks**: 97 · **Open issues**: 176 · **Contributors**: 10
 
 ## Totals (cumulative)
 
@@ -47,12 +47,24 @@ Total: **78,594** lines of code across **309** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 2 | 3 | 2 | 0 | 2 |
-| last60d | 2026-10-05 | 0 | 140 | 3 | 120 | 1 | 116 |
-| 90d | 2026-09-05 | 0 | 160 | 3 | 139 | 1 | 284 |
-| last180d | 2026-06-07 | 0 | 160 | 3 | 140 | 1 | 316 |
-| 360d | 2025-12-09 | 1 | 163 | 3 | 141 | 1 | 417 |
-| last720d | 2024-12-14 | 7 | 170 | 3 | 147 | 2 | 749 |
+| 30d | 2026-11-05 | 0 | 2 | 3 | 2 | 0 | 2 |
+| last60d | 2026-10-06 | 0 | 123 | 3 | 103 | 1 | 116 |
+| 90d | 2026-09-06 | 0 | 160 | 3 | 139 | 1 | 284 |
+| last180d | 2026-06-08 | 0 | 160 | 3 | 140 | 1 | 316 |
+| 360d | 2025-12-10 | 1 | 163 | 3 | 141 | 1 | 417 |
+| last720d | 2024-12-15 | 7 | 170 | 3 | 147 | 2 | 747 |
+
+## Distribution status
+
+Reported by **23** distros on [repology.org](https://repology.org/project/terminaltexteffects). **9** are ✅ on the latest upstream release, **13** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.15.0` | ✅ latest |
+| Debian 14 | `0.15.0` | ✅ latest |
+| Debian 13 | `0.12.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.14.2` | ⚠️ outdated |
+| Nix unstable | `0.15.0` | ✅ latest |
 
 ## Improve this data
 
@@ -63,4 +75,4 @@ Install metadata for terminaltexteffects lives in the [x-cmd/install](https://gi
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T01:12:25Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T07:57:02Z._
