@@ -37,22 +37,22 @@ Total: **78,594** lines of code across **309** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 4,331 · **Forks**: 97 · **Open issues**: 176 · **Contributors**: 10
+- **Stars**: 4,333 · **Forks**: 97 · **Open issues**: 179 · **Contributors**: 10
 
 ## Totals (cumulative)
 
-- **Releases**: 9 · **Merged PRs**: 176 · **Open PRs**: 3 · **Closed issues**: 173 · **Open issues**: 3 · **Commits**: 2109
+- **Releases**: 9 · **Merged PRs**: 176 · **Open PRs**: 4 · **Closed issues**: 173 · **Open issues**: 6 · **Commits**: 2109
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 2 | 3 | 2 | 0 | 2 |
-| last60d | 2026-10-10 | 0 | 110 | 3 | 89 | 1 | 76 |
-| 90d | 2026-09-10 | 0 | 160 | 3 | 139 | 1 | 243 |
-| last180d | 2026-06-12 | 0 | 160 | 3 | 140 | 1 | 314 |
-| 360d | 2025-12-14 | 1 | 163 | 3 | 141 | 1 | 417 |
-| last720d | 2024-12-19 | 7 | 170 | 3 | 147 | 2 | 741 |
+| 30d | 2026-11-10 | 0 | 2 | 4 | 2 | 3 | 2 |
+| last60d | 2026-10-11 | 0 | 105 | 4 | 86 | 3 | 76 |
+| 90d | 2026-09-11 | 0 | 160 | 4 | 139 | 4 | 243 |
+| last180d | 2026-06-13 | 0 | 160 | 4 | 140 | 4 | 314 |
+| 360d | 2025-12-15 | 1 | 163 | 4 | 141 | 4 | 417 |
+| last720d | 2024-12-20 | 7 | 170 | 4 | 147 | 5 | 741 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for terminaltexteffects lives in the [x-cmd/install](https://gi
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:02:54Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T16:40:03Z._
