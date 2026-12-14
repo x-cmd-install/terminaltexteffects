@@ -14,11 +14,11 @@ x install terminaltexteffects
 
 ## Code insight
 
-Total: **62,838** lines of code across **253** files in the top 5 languages.
+Total: **63,051** lines of code across **254** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 57,487 | 294 | 9,718 | 248 |
+| Python | 57,581 | 295 | 9,730 | 249 |
 | PowerShell | 4,271 | 8 | 0 | 2 |
 | Bash | 440 | 32 | 31 | 1 |
 | Toml | 201 | 8 | 24 | 1 |
@@ -33,26 +33,26 @@ Total: **62,838** lines of code across **253** files in the top 5 languages.
 ## Release
 
 - **Latest**: `release-0.15.0` (2026-05-10)
-- **Last commit**: 2026-12-12
+- **Last commit**: 2026-12-13
 
 ## Popularity
 
-- **Stars**: 4,337 · **Forks**: 97 · **Open issues**: 191 · **Contributors**: 10
+- **Stars**: 4,338 · **Forks**: 98 · **Open issues**: 191 · **Contributors**: 10
 
 ## Totals (cumulative)
 
-- **Releases**: 9 · **Merged PRs**: 183 · **Open PRs**: 4 · **Closed issues**: 180 · **Open issues**: 11 · **Commits**: 2116
+- **Releases**: 9 · **Merged PRs**: 187 · **Open PRs**: 4 · **Closed issues**: 184 · **Open issues**: 7 · **Commits**: 2120
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 9 | 4 | 9 | 8 | 7 |
-| last60d | 2026-10-14 | 0 | 81 | 4 | 78 | 8 | 30 |
-| 90d | 2026-09-14 | 0 | 167 | 4 | 146 | 9 | 220 |
-| last180d | 2026-06-16 | 0 | 167 | 4 | 147 | 9 | 321 |
-| 360d | 2025-12-18 | 1 | 170 | 4 | 148 | 9 | 424 |
-| last720d | 2024-12-23 | 7 | 177 | 4 | 154 | 10 | 748 |
+| 30d | 2026-11-14 | 0 | 13 | 4 | 13 | 4 | 11 |
+| last60d | 2026-10-15 | 0 | 80 | 4 | 78 | 4 | 34 |
+| 90d | 2026-09-15 | 0 | 171 | 4 | 150 | 5 | 224 |
+| last180d | 2026-06-17 | 0 | 171 | 4 | 151 | 5 | 325 |
+| 360d | 2025-12-19 | 1 | 174 | 4 | 152 | 5 | 428 |
+| last720d | 2024-12-24 | 7 | 181 | 4 | 158 | 6 | 752 |
 
 ## Distribution status
 
@@ -75,4 +75,4 @@ Install metadata for terminaltexteffects lives in the [x-cmd/install](https://gi
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:03:53Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T15:30:03Z._
