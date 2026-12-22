@@ -37,22 +37,34 @@ Total: **63,051** lines of code across **254** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 4,342 · **Forks**: 98 · **Open issues**: 191 · **Contributors**: 10
+- **Stars**: 4,343 · **Forks**: 98 · **Open issues**: 191 · **Contributors**: 10
 
 ## Totals (cumulative)
 
-- **Releases**: 9 · **Merged PRs**: 187 · **Open PRs**: 4 · **Closed issues**: 184 · **Open issues**: 7 · **Commits**: 2120
+- **Releases**: 9 · **Merged PRs**: 187 · **Open PRs**: 5 · **Closed issues**: 184 · **Open issues**: 7 · **Commits**: 2120
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 11 | 4 | 11 | 4 | 11 |
-| last60d | 2026-10-22 | 0 | 39 | 4 | 38 | 4 | 28 |
-| 90d | 2026-09-22 | 0 | 171 | 4 | 150 | 5 | 183 |
-| last180d | 2026-06-24 | 0 | 171 | 4 | 151 | 5 | 325 |
-| 360d | 2025-12-26 | 1 | 174 | 4 | 152 | 5 | 428 |
-| last720d | 2024-12-31 | 7 | 181 | 4 | 158 | 6 | 752 |
+| 30d | 2026-11-22 | 0 | 11 | 5 | 11 | 4 | 11 |
+| last60d | 2026-10-23 | 0 | 39 | 5 | 38 | 4 | 28 |
+| 90d | 2026-09-23 | 0 | 171 | 5 | 150 | 5 | 183 |
+| last180d | 2026-06-25 | 0 | 171 | 5 | 151 | 5 | 325 |
+| 360d | 2025-12-27 | 1 | 174 | 5 | 152 | 5 | 428 |
+| last720d | 2025-01-01 | 7 | 181 | 5 | 158 | 6 | 752 |
+
+## Distribution status
+
+Reported by **23** distros on [repology.org](https://repology.org/project/terminaltexteffects). **9** are ✅ on the latest upstream release, **13** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.15.0` | ✅ latest |
+| Debian 14 | `0.15.0` | ✅ latest |
+| Debian 13 | `0.12.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.14.2` | ⚠️ outdated |
+| Nix unstable | `0.15.0` | ✅ latest |
 
 ## Improve this data
 
@@ -63,4 +75,4 @@ Install metadata for terminaltexteffects lives in the [x-cmd/install](https://gi
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:47:32Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:37:30Z._
