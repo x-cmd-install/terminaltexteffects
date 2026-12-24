@@ -47,12 +47,12 @@ Total: **63,051** lines of code across **254** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 11 | 5 | 11 | 4 | 11 |
-| last60d | 2026-10-24 | 0 | 38 | 5 | 38 | 4 | 28 |
-| 90d | 2026-09-24 | 0 | 171 | 5 | 150 | 5 | 183 |
-| last180d | 2026-06-26 | 0 | 171 | 5 | 150 | 5 | 325 |
-| 360d | 2025-12-28 | 1 | 174 | 5 | 152 | 5 | 428 |
-| last720d | 2025-01-02 | 7 | 181 | 5 | 158 | 6 | 752 |
+| 30d | 2026-11-24 | 0 | 11 | 5 | 11 | 4 | 11 |
+| last60d | 2026-10-25 | 0 | 37 | 5 | 37 | 4 | 28 |
+| 90d | 2026-09-25 | 0 | 171 | 5 | 150 | 5 | 183 |
+| last180d | 2026-06-27 | 0 | 171 | 5 | 150 | 5 | 325 |
+| 360d | 2025-12-29 | 1 | 174 | 5 | 152 | 5 | 428 |
+| last720d | 2025-01-03 | 7 | 181 | 5 | 158 | 6 | 752 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for terminaltexteffects lives in the [x-cmd/install](https://gi
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:11:55Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:13:40Z._
