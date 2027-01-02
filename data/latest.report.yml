@@ -7,7 +7,7 @@ about:
   latestVersion: "release-0.15.0"
   latestRelease: "release-0.15.0"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:01:05Z
+  collectedAt: 2027-01-02T06:31:39Z
 timeline:
   created: 2023-07-24
   lastCommit: 2026-12-13
@@ -20,7 +20,7 @@ popularity:
   fork: 99
   release: 9
   contributor: 10
-  pullRequest: 207
+  pullRequest: 209
   issue: 191
 language:
   Python: 2765419
@@ -32,15 +32,15 @@ language:
 totalBytes: 2949212
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
     mergedPR: 11
-    openPR: 2
+    openPR: 4
     closedIssue: 11
     openIssue: 4
     commit: 11
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
     mergedPR: 13
     openPR: 5
@@ -48,15 +48,15 @@ recent:
     openIssue: 4
     commit: 13
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
-    mergedPR: 170
+    mergedPR: 165
     openPR: 5
-    closedIssue: 150
+    closedIssue: 145
     openIssue: 5
     commit: 157
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 0
     mergedPR: 171
     openPR: 5
@@ -64,15 +64,15 @@ recent:
     openIssue: 5
     commit: 325
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 1
-    mergedPR: 173
+    mergedPR: 172
     openPR: 5
     closedIssue: 152
     openIssue: 5
     commit: 426
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 7
     mergedPR: 181
     openPR: 5
@@ -88,7 +88,7 @@ total:
   commit: 2120
 ---
 path: /home/runner/.x-repo/github.com/ChrisBuilds/terminaltexteffects
-collectedAt: 2027-01-01T07:01:24Z
+collectedAt: 2027-01-02T06:32:09Z
 loc:
   Python:
     code: 57581
